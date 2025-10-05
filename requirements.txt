@@ -1,0 +1,7 @@
+#pip install 
+
+spyne
+zeep
+lxml
+
+
